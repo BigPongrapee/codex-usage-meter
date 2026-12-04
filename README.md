@@ -1,3 +1,5 @@
+![Codex Usage Meter](assets/cover.png)
+
 # Codex Usage Meter
 
 **Two numbers. Nothing hidden.**
