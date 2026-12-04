@@ -36,10 +36,14 @@ swiftc CodexMeter.swift -o CodexMeter
 ./CodexMeter
 ```
 
-If the launcher is included, use `bash run-codex-meter.sh` to rebuild and launch in the background.
+Use `bash cm.sh` to rebuild and launch in the background.
 
 ## Security notes
 
 Review the Swift source and launcher before running. A trusted Codex executable on PATH is required. This early prototype should be checked for request timeouts, process cleanup, and error handling before a public release. The design minimizes unnecessary access; it does not guarantee absolute security.
 
 Independent community project; not affiliated with or endorsed by OpenAI.
+
+## License
+
+[MIT License](LICENSE).
